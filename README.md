@@ -8,13 +8,11 @@
 [![GitHub](https://img.shields.io/badge/GitHub-sanjeev0276-black?style=flat&logo=github)](https://github.com/sanjeev0276)
 ---
 #### Portfolio Note
-
 The projects in this portfolio are intentionally designed to **simulate the real workflows of an Identity & Access Management (IAM) Engineer working in enterprise environments** 
 
 Each project focuses on practical enterprise IAM tasks such as **identity lifecycle automation (JML), RBAC design, access governance, privileged access management, Zero Trust, and integration between systems like Active Directory, Okta, SailPoint, and Microsoft Entra ID**.
 
 The goal is to demonstrate **how an IAM Engineer designs, automates, and manages identity systems at scale**, using scripting (PowerShell, Python), identity platforms, Terraform IaC,SQL, and security best practices to enforce consistent access control across hybrid environments.
-
 ---
 ### 🏗️ GitHub: IAM Projects (3 Projects - 16 Labs Completed)
 **🔹 [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) - 5 Labs:**
