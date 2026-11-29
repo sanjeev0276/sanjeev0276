@@ -27,7 +27,7 @@ Okta | SAML/OIDC SSO | RBAC | Lifecycle | Access Governance
 ---
 **Current Focus:** SailPoint IIQ Training | TechFios IAM Program | Targeting IAM/IGA Engineer roles Jan 2027 DFW In-Person/Hybrid or US Remote
 
-**Stack:** Okta | SailPoint IGA | Microsoft Entra ID | Active Directory | PowerShell | Python | SQL | Terraform | Azure | AWS | SAML  <br><br>
+**Stack:** Microsoft Entra ID | Okta | SailPoint IGA |  Active Directory | PowerShell | Python | SQL | Terraform | Azure | AWS | SAML  <br><br>
 ![Okta](https://img.shields.io/badge/Okta-Workforce_IAM-007DC1?style=flat-square&logo=okta&logoColor=white)
 ![Entra ID](https://img.shields.io/badge/Entra_ID-P2-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 ![SAML 2.0](https://img.shields.io/badge/SAML-2.0-FF6A00?style=flat-square)
@@ -35,4 +35,4 @@ Okta | SAML/OIDC SSO | RBAC | Lifecycle | Access Governance
 ![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Zero Trust](https://img.shields.io/badge/Zero_Trust-Architecture-000000?style=flat-square)
 
-🔓 Open to IAM/IGA roles | 🛡️ 1600 LinkedIn followers | 🛡️ 500+ LinkedIn connections| 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
+🔓 Open to IAM/IGA roles | 🛡️ 1650 LinkedIn followers | 🛡️ 500+ LinkedIn connections| 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
