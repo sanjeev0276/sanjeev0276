@@ -2,17 +2,13 @@
 ### Sanjeev Shrestha
 🛡 **U.S. Citizen** | 📍**DFW Metroplex, Texas (In-Person/Hybrid) or Remote USA** | 🔗 www.linkedin.com/in/sanjeev-shrestha-iam 
 #### 🔐 IAM/IGA Engineer Microsoft Entra ID | Okta | SailPoint IGA | Active Directory | 15+ Years Enterprise IT 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sanjeevshresthaiam-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/sanjeev-shrestha-iam)
-[![Location](https://img.shields.io/badge/Location-Allen%2C%20TX%20%7C%20DFW-green)]()
-[![Focus](https://img.shields.io/badge/Focus-Identity%20%26%20Access%20Management-orange)]()
-[![GitHub](https://img.shields.io/badge/GitHub-sanjeev0276-black?style=flat&logo=github)](https://github.com/sanjeev0276)
 ---
-#### Portfolio Note
-The projects in this portfolio are intentionally designed to **simulate the real workflows of an Identity & Access Management (IAM) Engineer working in enterprise environments** 
+#### 📋 Portfolio Note
+The projects in this portfolio are intentionally designed to **simulate the real workflows of an Identity & Access Management (IAM) and IGA Engineer working in enterprise environments** 
 
-Each project focuses on practical enterprise IAM tasks such as **identity lifecycle automation (JML), RBAC design, access governance, privileged access management, Zero Trust, and integration between systems like Active Directory, Okta, SailPoint, and Microsoft Entra ID**.
+Each project focuses on practical enterprise IAM tasks such as **identity lifecycle automation (JML), RBAC design, access governance, privileged access management, Zero Trust, and integration between systems like Microsoft Entra ID, Okta, SailPoint, and Active Directory**.
 
-The goal is to demonstrate **how an IAM Engineer designs, automates, and manages identity systems at scale**, using scripting (PowerShell, Python), identity platforms, Terraform IaC,SQL, and security best practices to enforce consistent access control across hybrid environments.
+The goal is to demonstrate **how an IAM/IGA Engineer designs, automates, and manages identity systems at scale**, using scripting (PowerShell, Python), identity platforms, Terraform IaC,SQL, and security best practices to enforce consistent access control across hybrid environments.
 
 ---
 ### 🏗️ GitHub: IAM Projects (3 Projects - 16 Labs Completed)
