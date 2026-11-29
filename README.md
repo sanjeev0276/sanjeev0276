@@ -25,9 +25,12 @@ SAML SSO, RBAC, MFA, JML Lifecycle, Group Rules and Access Governance
 Okta | SAML/OIDC SSO | RBAC | Lifecycle | Access Governance
 
 ---
-**Current Focus:** SailPoint IIQ Training | TechFios IAM Program | Targeting IAM/IGA Engineer roles Jan 2027 DFW In-Person/Hybrid or US Remote
 
-**Stack:** Microsoft Entra ID | Okta | SailPoint IGA |  Active Directory | PowerShell | Python | SQL | Terraform | Azure | AWS | SAML  <br><br>
+**🎯 Targeting IAM Engineer / Identity Engineer / Okta Engineer roles — DFW (In-Person/Hybrid) / US Remote
+
+**🔍 Current Focus:** SailPoint IIQ Training from TechFios| Hybrid identity engineering projects (focus on Entra ID, SailPoint, okta, AD)
+
+**🧩 Stack:** Microsoft Entra ID | Okta | SailPoint IGA |  Active Directory | PowerShell | Python | SQL | Terraform | Azure | AWS | SAML  <br><br>
 ![Okta](https://img.shields.io/badge/Okta-Workforce_IAM-007DC1?style=flat-square&logo=okta&logoColor=white)
 ![Entra ID](https://img.shields.io/badge/Entra_ID-P2-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 ![SAML 2.0](https://img.shields.io/badge/SAML-2.0-FF6A00?style=flat-square)
