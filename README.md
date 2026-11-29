@@ -24,9 +24,10 @@ PowerShell | Okta Workforce | SAML 2.0 | MFA | RBAC | JML
 SAML SSO, RBAC, MFA, JML Lifecycle, Group Rules and Access Governance
 Okta | SAML/OIDC SSO | RBAC | Lifecycle | Access Governance
 
----
+**🎯 Target positions:**
+IAM/IGA Engineer | Microsoft Entra ID Engineer | Okta Engineer | SailPoint Engineer |  Identity Engineer | IAM Automation Engineer<br>
 
-🎯 Targeting IAM Engineer / Identity Engineer / Okta Engineer roles — DFW (In-Person/Hybrid) / US Remote
+🤝 U.S. Citizen | Open to Government/Federal/Corporate/Healthcare/Public/Private contract & full-time jobs
 
 **🔍 Current Focus:** SailPoint IIQ Training from TechFios| Hybrid identity engineering projects (focus on Entra ID, SailPoint, okta, AD)
 
