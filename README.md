@@ -26,7 +26,7 @@ Okta | SAML/OIDC SSO | RBAC | Lifecycle | Access Governance
 
 ---
 
-**🎯 Targeting IAM Engineer / Identity Engineer / Okta Engineer roles — DFW (In-Person/Hybrid) / US Remote
+🎯 Targeting IAM Engineer / Identity Engineer / Okta Engineer roles — DFW (In-Person/Hybrid) / US Remote
 
 **🔍 Current Focus:** SailPoint IIQ Training from TechFios| Hybrid identity engineering projects (focus on Entra ID, SailPoint, okta, AD)
 
