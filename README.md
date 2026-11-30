@@ -6,7 +6,7 @@
 #### 📋 Portfolio Note
 This portfolio simulates enterprise IAM/IGA operations—featuring **JML lifecycle automation, RBAC, access governance, access certification, Integration and Zero Trust.** 
 
-It showcases how to design and automate identity systems across **Microsoft Entra ID, Okta, SailPoint, Active Directory, and Hybrid environments using PowerShell, Python, SQL, Terraform IaC, and security best practices.**
+It showcases how to design and automate identity systems across **Microsoft Entra ID, Okta, SailPoint, Active Directory, and Hybrid environments using PowerShell, Python, SQL, Terraform IaC**, and security best practices.
 
 ---
 ### 🏗️ 4 IAM/IGA Projects - 20 Labs Completed. Built in 2026
