@@ -16,9 +16,8 @@ The goal is to demonstrate **how an IAM/IGA Engineer designs, automates, and man
 AD Foundation, RBAC, Offboarding, Lockout, Entra Connect - AD VMWare Workstation On-Prem to Microsoft Entra ID.
 Active Directory | Entra ID | Hybrid AD | RBAC | Offboarding | Lockout | PowerShell
 
-![NEW](https://img.shields.io/badge/-NEW-brightgreen)
 **🔹 [SailPoint-IIQ IGA Fundamentals Project](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md) - 4 Labs:**
-Identity Foundation | RBAC and Entitlements | SoD and Policy Violations | Access Certification and Requests
+Identity Foundation | RBAC and Entitlements | SoD and Policy Violations | Access Certification and Requests ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
 
 **🔹 [Okta Series Project](https://github.com/sanjeev0276/Okta-IAM-Series/blob/main/README.md) - 6 Labs:**
 AD Azure VM (Windows Server 2025 DC) → Okta *.okta.com → RBAC → SAML SSO Slack/Workspace/SharePoint → MFA Adaptive Zero Trust → JML Automation PowerShell CSV Batch
