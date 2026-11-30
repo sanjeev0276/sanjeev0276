@@ -4,11 +4,11 @@
 #### 🔐 IAM/IGA Engineer | Microsoft Entra ID | Okta | SailPoint IGA | Active Directory | 15+ Years Enterprise IT 
 ---
 #### 📋 Portfolio Note
-The projects in this portfolio are intentionally designed to **simulate the real workflows of an Identity & Access Management (IAM) and IGA Engineer working in enterprise environments** 
+The projects in this portfolio are intentionally designed to **simulate the real workflows of an IAM and IGA Engineer working in enterprise environments** 
 
-Each project focuses on practical enterprise IAM tasks such as **identity lifecycle automation (JML), RBAC design, access governance, privileged access management, Zero Trust, and integration between systems like Microsoft Entra ID, Okta, SailPoint, and Active Directory**.
+Each project focuses on practical enterprise IAM tasks such as **identity lifecycle automation (JML), RBAC design, access governance, privileged access management, access certification, Zero Trust, and integration between systems like Microsoft Entra ID, Okta, SailPoint, and Active Directory**.
 
-The goal is to demonstrate **how an IAM/IGA Engineer designs, automates, and manages identity systems at scale**, using scripting (PowerShell, Python), identity platforms, Terraform IaC,SQL, and security best practices to enforce consistent access control across hybrid environments.
+The goal is to demonstrate **how an IAM/IGA Engineer designs, automates, and manages identity systems at scale**, using scripting (PowerShell, Python), identity platforms, Terraform IaC, SQL, and security best practices to enforce consistent access control across hybrid environments.
 
 ---
 ### 🏗️ 4 Projects - 20 Labs Completed. Built in 2026
@@ -31,9 +31,9 @@ Okta | SAML/OIDC SSO | RBAC | Lifecycle | Access Governance
 **🎯 Target positions:**
 IAM/IGA Engineer | Microsoft Entra ID Engineer | Okta Engineer | SailPoint Engineer |  Identity Engineer | IAM Automation Engineer<br>
 
-🤝 Open to Government/Federal/Corporate/Healthcare/Public/Private contract & full-time jobs
+🔓 Open to Government/Federal/Corporate/Healthcare/Public/Private contract & full-time jobs
 
-**🔍 Current Focus:** SailPoint IIQ Training from TechFios| Hybrid identity engineering projects (focus on Entra ID, SailPoint, okta, AD)
+**🔍 Current Focus:** SailPoint IIQ Training from TechFios| Hybrid identity engineering projects (focus on Entra ID, SailPoint, Okta, AD)
 
 **🧩 Stack:** Microsoft Entra ID | Okta | SailPoint IGA |  Active Directory | PowerShell | Python | SQL | Terraform | Azure | AWS | SAML  <br><br>
 ![Okta](https://img.shields.io/badge/Okta-Workforce_IAM-007DC1?style=flat-square&logo=okta&logoColor=white)
@@ -43,4 +43,4 @@ IAM/IGA Engineer | Microsoft Entra ID Engineer | Okta Engineer | SailPoint Engin
 ![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Zero Trust](https://img.shields.io/badge/Zero_Trust-Architecture-000000?style=flat-square)
 
-🔓 Open to IAM/IGA roles | 🛡️ 1650 LinkedIn followers | 🛡️ 500+ LinkedIn connections| 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
+🛡️ 1650 LinkedIn followers | 🛡️ 500+ LinkedIn connections| 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
