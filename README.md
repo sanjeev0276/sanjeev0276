@@ -11,7 +11,7 @@ Each project focuses on practical enterprise IAM tasks such as **identity lifecy
 The goal is to demonstrate **how an IAM/IGA Engineer designs, automates, and manages identity systems at scale**, using scripting (PowerShell, Python), identity platforms, Terraform IaC,SQL, and security best practices to enforce consistent access control across hybrid environments.
 
 ---
-### 🏗️ GitHub: IAM/IGA Projects (3 Projects - 16 Labs Completed)
+### 🏗️ GitHub: IAM/IGA Projects (4 Projects - 20 Labs Completed. Built in 2026)
 **🔹 [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) - 5 Labs:**
 AD Foundation, RBAC, Offboarding, Lockout, Entra Connect - AD VMWare Workstation On-Prem to Microsoft Entra ID.
 Active Directory | Entra ID | Hybrid AD | RBAC | Offboarding | Lockout | PowerShell
