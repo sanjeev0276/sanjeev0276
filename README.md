@@ -1,5 +1,4 @@
 ![MODERN IAM STACK](./IAM_Banner_GitHub.png)
-### Sanjeev Shrestha
 🛡 **U.S. Citizen** | 📍**DFW Metroplex, Texas (In-Person/Hybrid) or Remote USA** | 🔗 www.linkedin.com/in/sanjeev-shrestha-iam 
 #### 🔐 IAM/IGA Engineer | Microsoft Entra ID | Okta | SailPoint IGA | Active Directory | 15+ Years Enterprise IT 
 ---
