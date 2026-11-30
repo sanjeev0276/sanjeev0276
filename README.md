@@ -12,20 +12,16 @@ It showcases how to design and automate identity systems across **Microsoft Entr
 ### 🏗️ 4 IAM/IGA Projects - 20 Labs Completed. Built in 2026
 **🔹 [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) - 5 Labs:**
 AD Foundation, RBAC, Offboarding, Lockout, Entra Connect - AD VMWare Workstation On-Prem to Microsoft Entra ID.
-Active Directory | Entra ID | Hybrid AD | RBAC | Offboarding | Lockout | PowerShell
 
 **🔹 [SailPoint-IIQ IGA Fundamentals Project](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md) - 4 Labs:**
 Identity Foundation | RBAC and Entitlements | SoD and Policy Violations | Access Certification and Requests. 
-SailPoint IdentityIQ | IGA | RBAC | SoD | Access Certification | JML Governance
 ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
 
 **🔹 [Okta Series Project](https://github.com/sanjeev0276/Okta-IAM-Series/blob/main/README.md) - 6 Labs:**
 AD Azure VM (Windows Server 2025 DC) → Okta *.okta.com → RBAC → SAML SSO Slack/Workspace/SharePoint → MFA Adaptive Zero Trust → JML Automation PowerShell CSV Batch
-PowerShell | Okta Workforce | SAML 2.0 | MFA | RBAC | JML
 
 **🔹 [Okta Workforce Project](https://github.com/sanjeev0276/Okta-Workforce-IAM/blob/main/README.md) - 5 Labs:**
 SAML SSO, RBAC, MFA, JML Lifecycle, Group Rules and Access Governance
-Okta | SAML/OIDC SSO | RBAC | Lifecycle | Access Governance
 
 **🎯 Target positions:**
 IAM/IGA Engineer | Microsoft Entra ID Engineer | Okta Engineer | SailPoint Engineer |  Identity Engineer | IAM Automation Engineer<br>
