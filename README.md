@@ -28,8 +28,6 @@ IAM/IGA Engineer | Microsoft Entra ID Engineer | Okta Engineer | SailPoint Engin
 
 🔓 Open to Government/Federal/Corporate/Healthcare/Public/Private contract & full-time jobs
 
-**🔍 Current Focus:** SailPoint IIQ Training from TechFios | Hybrid identity engineering projects (focus on Entra ID, SailPoint, Okta, AD)
-
 **🧩 Stack:** Microsoft Entra ID | Okta | SailPoint IGA |  Active Directory | PowerShell | Python | SQL | Terraform | Azure | AWS | SAML  <br><br>
 ![Okta](https://img.shields.io/badge/Okta-Workforce_IAM-007DC1?style=flat-square&logo=okta&logoColor=white)
 ![Entra ID](https://img.shields.io/badge/Entra_ID-P2-0078D4?style=flat-square&logo=microsoft&logoColor=white)
@@ -38,4 +36,6 @@ IAM/IGA Engineer | Microsoft Entra ID Engineer | Okta Engineer | SailPoint Engin
 ![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Zero Trust](https://img.shields.io/badge/Zero_Trust-Architecture-000000?style=flat-square)
 
-🛡️ 1650 LinkedIn followers | 🛡️ 500+ LinkedIn connections | 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
+**🔍 Current Focus:** SailPoint IIQ Training from TechFios | Hybrid identity engineering projects (focus on Entra ID, SailPoint, Okta, AD)
+
+🛡️ 1700 LinkedIn followers | 🛡️ 500+ LinkedIn connections | 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
