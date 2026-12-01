@@ -32,7 +32,7 @@ IAM/IGA Engineer | Microsoft Entra ID Engineer | Okta Engineer | SailPoint Engin
 
 🔓 Open to Government/Federal/Corporate/Healthcare/Public/Private contract and full-time opportunities
 
-**🧩 Stack:** Microsoft Entra ID | Okta | SailPoint | Active Directory | PowerShell | Python | SQL | Terraform | Azure <br><br>
+**🧩 Stack:** Microsoft Entra ID | Okta | SailPoint | Active Directory | PowerShell | Python | SQL | Terraform <br><br>
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-Identity-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 ![Okta](https://img.shields.io/badge/Okta-Workforce_IAM-007DC1?style=flat-square&logo=okta&logoColor=white)
 ![SailPoint](https://img.shields.io/badge/SailPoint-IIQ_IGA-003087?style=flat-square&logo=sailpoint&logoColor=white)
