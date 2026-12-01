@@ -15,8 +15,7 @@ This portfolio simulates enterprise IAM/IGA operations — featuring **JML lifec
 ---
 #### 🏗️ 4 IAM/IGA Projects - 20 Labs Completed. Built in 2026
 **🔹 [SailPoint-IIQ IGA Fundamentals Project](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md) - 4 Labs:**
-Identity Foundation | RBAC and Entitlements | SoD and Policy Violations | Access Certification and Requests. 
-![NEW](https://img.shields.io/badge/-NEW-brightgreen)
+Identity Foundation | RBAC & Entitlements | SoD & Policy Violations | Access Certification & Requests. ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
 
 **🔹 [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) - 5 Labs:**
 AD Foundation, RBAC, Offboarding, Lockout, Entra Connect - On-premises Active Directory (VMware Workstation) → Microsoft Entra ID..
