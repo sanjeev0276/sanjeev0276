@@ -30,11 +30,10 @@ IAM/IGA Engineer | Microsoft Entra ID Engineer | Okta Engineer | SailPoint Engin
 🔓 Open to Government/Federal/Corporate/Healthcare/Public/Private contract and full-time opportunities
 
 **🧩 Stack:** Microsoft Entra ID | Okta | SailPoint | Active Directory | PowerShell | Python | SQL | Terraform | Azure <br><br>
-![Okta](https://img.shields.io/badge/Okta-Workforce_IAM-007DC1?style=flat-square&logo=okta&logoColor=white)
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-Identity-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![SAML 2.0](https://img.shields.io/badge/SAML-2.0-FF6A00?style=flat-square)
-![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Zero Trust](https://img.shields.io/badge/Zero_Trust-Architecture-000000?style=flat-square)
+![Okta](https://img.shields.io/badge/Okta-Workforce_IAM-007DC1?style=flat-square&logo=okta&logoColor=white)
+![SailPoint](https://img.shields.io/badge/SailPoint-IIQ_IGA-003087?style=flat-square&logo=sailpoint&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-Identity-003366?style=flat-square&logo=microsoft&logoColor=white)
 
 **🔍 Current Focus:** SailPoint IIQ Training from TechFios | Hybrid identity engineering projects (focus on Entra ID, SailPoint, Okta, AD)
 
