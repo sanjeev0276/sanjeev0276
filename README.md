@@ -1,9 +1,14 @@
 ![MODERN IAM STACK](./IAM_Banner_GitHub_V2.png)
+
 ---
-🛡 **U.S. Citizen** | 📍**DFW Metroplex, Texas (In-Person/Hybrid) or Remote USA** | 🔗 www.linkedin.com/in/sanjeev-shrestha-iam 
-#### 🔐 IAM/IGA Engineer | Microsoft Entra ID | Okta | SailPoint IGA | Active Directory | 15+ Years Enterprise IT 
+
+🛡 **U.S. Citizen** | 📍 **DFW Metroplex, Texas (In-Person/Hybrid) or Remote USA** | 🔗 [www.linkedin.com/in/sanjeev-shrestha-iam](https://www.linkedin.com/in/sanjeev-shrestha-iam)
+
+#### 🔐 IAM/IGA Engineer | Microsoft Entra ID | Okta | SailPoint IGA | Active Directory | 15+ Years Enterprise IT
+
+<sub>🛡️ 1,700+ LinkedIn followers | 🛡️ 500+ LinkedIn connections</sub>
+
 ---
-<small>🛡️ 1,700+ LinkedIn followers | 🛡️ 500+ LinkedIn connections</small>
 #### 📋 Portfolio Note
 This portfolio simulates enterprise IAM/IGA operations — featuring **JML lifecycle automation, RBAC, access governance, access certification, integration, and Zero Trust**. It demonstrates designing and automating identity systems across **Microsoft Entra ID, Okta, SailPoint, Active Directory,** and hybrid environments using **PowerShell, Python, SQL, and Terraform**.
 
