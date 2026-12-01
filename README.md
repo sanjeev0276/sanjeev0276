@@ -2,12 +2,10 @@
 ---
 🛡 **U.S. Citizen** | 📍**DFW Metroplex, Texas (In-Person/Hybrid) or Remote USA** | 🔗 www.linkedin.com/in/sanjeev-shrestha-iam 
 #### 🔐 IAM/IGA Engineer | Microsoft Entra ID | Okta | SailPoint IGA | Active Directory | 15+ Years Enterprise IT 
-
 ---
+<small>🛡️ 1,700+ LinkedIn followers | 🛡️ 500+ LinkedIn connections</small>
 #### 📋 Portfolio Note
-This portfolio simulates enterprise IAM/IGA operations—featuring **JML lifecycle automation, RBAC, access governance, access certification, Integration and Zero Trust.** 
-
-It showcases how to design and automate identity systems across **Microsoft Entra ID, Okta, SailPoint, Active Directory, and Hybrid environments using PowerShell, Python, SQL, Terraform IaC**, and security best practices.
+This portfolio simulates enterprise IAM/IGA operations — featuring **JML lifecycle automation, RBAC, access governance, access certification, integration, and Zero Trust**. It demonstrates designing and automating identity systems across **Microsoft Entra ID, Okta, SailPoint, Active Directory,** and hybrid environments using **PowerShell, Python, SQL, and Terraform**.
 
 ---
 #### 🏗️ 4 IAM/IGA Projects - 20 Labs Completed. Built in 2026
@@ -36,5 +34,3 @@ IAM/IGA Engineer | Microsoft Entra ID Engineer | Okta Engineer | SailPoint Engin
 ![Active Directory](https://img.shields.io/badge/Active_Directory-Identity-003366?style=flat-square&logo=microsoft&logoColor=white)
 
 **🔍 Current Focus:** SailPoint IIQ Training from TechFios | Hybrid identity engineering projects (focus on Entra ID, SailPoint, Okta, AD)
-
-🛡️ 1700+ LinkedIn followers | 🛡️ 500+ LinkedIn connections | 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
