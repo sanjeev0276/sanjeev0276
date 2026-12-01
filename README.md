@@ -38,4 +38,4 @@ IAM/IGA Engineer | Microsoft Entra ID Engineer | Okta Engineer | SailPoint Engin
 
 **🔍 Current Focus:** SailPoint IIQ Training from TechFios | Hybrid identity engineering projects (focus on Entra ID, SailPoint, Okta, AD)
 
-🛡️ 1650 LinkedIn followers | 🛡️ 500+ LinkedIn connections | 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
+🛡️ 1700 LinkedIn followers | 🛡️ 500+ LinkedIn connections | 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
