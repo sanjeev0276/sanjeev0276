@@ -10,12 +10,11 @@ This portfolio simulates enterprise IAM/IGA operations—featuring **JML lifecyc
 It showcases how to design and automate identity systems across **Microsoft Entra ID, Okta, SailPoint, Active Directory, and Hybrid environments using PowerShell, Python, SQL, Terraform IaC**, and security best practices.
 
 ---
-
+#### 🏗️ 4 IAM/IGA Projects - 20 Labs Completed. Built in 2026
 **🔹 [SailPoint-IIQ IGA Fundamentals Project](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md) - 4 Labs:**
 Identity Foundation | RBAC and Entitlements | SoD and Policy Violations | Access Certification and Requests. 
 ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
 
-#### 🏗️ 4 IAM/IGA Projects - 20 Labs Completed. Built in 2026
 **🔹 [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) - 5 Labs:**
 AD Foundation, RBAC, Offboarding, Lockout, Entra Connect - AD VMWare Workstation On-Prem to Microsoft Entra ID.
 
