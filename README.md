@@ -1,4 +1,4 @@
-![MODERN IAM STACK](./IAM_Banner_GitHub.png)
+![MODERN IAM STACK](./IAM_Banner_GitHub_V2.png)
 ---
 🛡 **U.S. Citizen** | 📍**DFW Metroplex, Texas (In-Person/Hybrid) or Remote USA** | 🔗 www.linkedin.com/in/sanjeev-shrestha-iam 
 #### 🔐 IAM/IGA Engineer | Microsoft Entra ID | Okta | SailPoint IGA | Active Directory | 15+ Years Enterprise IT 
@@ -10,7 +10,7 @@ This portfolio simulates enterprise IAM/IGA operations—featuring **JML lifecyc
 It showcases how to design and automate identity systems across **Microsoft Entra ID, Okta, SailPoint, Active Directory, and Hybrid environments using PowerShell, Python, SQL, Terraform IaC**, and security best practices.
 
 ---
-### 🏗️ 4 IAM/IGA Projects - 20 Labs Completed. Built in 2026
+#### 🏗️ 4 IAM/IGA Projects - 20 Labs Completed. Built in 2026
 **🔹 [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) - 5 Labs:**
 AD Foundation, RBAC, Offboarding, Lockout, Entra Connect - AD VMWare Workstation On-Prem to Microsoft Entra ID.
 
