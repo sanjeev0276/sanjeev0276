@@ -6,7 +6,7 @@
 
 #### 🔐 IAM/IGA Engineer | Microsoft Entra ID | Okta | SailPoint IGA | Active Directory | 15+ Years Enterprise IT
 
-<sub>🛡️ 1,700+ LinkedIn followers | 🛡️ 500+ LinkedIn connections</sub>
+<small>🛡️ 1,700+ LinkedIn followers | 🛡️ 500+ LinkedIn connections</small>
 
 ---
 #### 📋 Portfolio Note
