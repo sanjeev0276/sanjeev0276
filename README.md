@@ -1,7 +1,7 @@
 ![MODERN IAM STACK](./IAM_Banner_GitHub_V2.png)
 
 ---
-#### 🔐 IAM/IGA Engineer | Microsoft Entra ID | Okta | SailPoint IGA | Active Directory | 15+ Years Enterprise IT
+#### 🔐 IAM/IGA Engineer | Microsoft Entra ID | Okta | SailPoint | Active Directory | 15+ Years Enterprise IT
 
 🛡 **U.S. Citizen** | 📍 **DFW Metroplex, Texas In-Person/Hybrid or Remote USA** | 🔗 [www.linkedin.com/in/sanjeev-shrestha-iam](https://www.linkedin.com/in/sanjeev-shrestha-iam)
 
