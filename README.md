@@ -15,7 +15,7 @@ Identity Foundation | RBAC & Entitlements | SoD & Policy Violations | Access Cer
 AD Foundation, RBAC, Offboarding, Lockout, Entra Connect - On-premises Active Directory (VMware Workstation) → Microsoft Entra ID.
 
 **🔹 [Okta Series Project](https://github.com/sanjeev0276/Okta-IAM-Series/blob/main/README.md) - 6 Labs:**
-AD Azure VM (Windows Server 2025 DC) AD → Okta → RBAC → SAML SSO → MFA → JML Automation PowerShell
+AD Azure VM (Windows Server 2025 DC) → Okta → RBAC → SAML SSO → MFA → JML Automation PowerShell
 
 **🔹 [Okta Workforce Project](https://github.com/sanjeev0276/Okta-Workforce-IAM/blob/main/README.md) - 5 Labs:**
 SAML SSO, RBAC, MFA, JML Lifecycle, Group Rules and Access Governance
@@ -30,11 +30,11 @@ IAM/IGA Engineer | Entra ID Engineer | Okta Engineer | SailPoint Engineer | Iden
 **🧩 Stack:** Entra ID | Okta | SailPoint | Active Directory | PowerShell | Python | SQL | Terraform | Azure <br><br>
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-Identity-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 ![Okta](https://img.shields.io/badge/Okta-Workforce_IAM-007DC1?style=flat-square&logo=okta&logoColor=white)
-![SailPoint](https://img.shields.io/badge/SailPoint-IIQ_IGA-003087?style=flat-square&logo=sailpoint&logoColor=white)
+![SailPoint](https://img.shields.io/badge/SailPoint-IIQ_IGA-003087?style=flat-square&logo=shield&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-Identity-003366?style=flat-square&logo=microsoft&logoColor=white)
 
 **🔍 Current Focus:** SailPoint IIQ Training from TechFios | Hybrid identity engineering projects (focus on Entra ID, SailPoint, Okta, AD)
 
 <small>🛡️ 500+ LinkedIn connections  | 🛡️ 1,800+ followers </small>
 
-**🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
+**🌐 Connect with me on LinkedIn:** 🔗 [www.linkedin.com/in/sanjeev-shrestha-iam](https://www.linkedin.com/in/sanjeev-shrestha-iam)
