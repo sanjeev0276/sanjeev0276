@@ -5,7 +5,7 @@
 
 🛡 **U.S. Citizen** | 📍 **DFW Metroplex, Texas (In-Person/Hybrid) or Remote USA** | 🔗 [www.linkedin.com/in/sanjeev-shrestha-iam](https://www.linkedin.com/in/sanjeev-shrestha-iam)
 
-<small>🛡️ 500+ LinkedIn connections  | 🛡️ 1,700+ followers </small>
+<small>🛡️ 500+ LinkedIn connections  | 🛡️ 1,800+ followers </small>
 
 ---
 #### 📋 Portfolio Note
