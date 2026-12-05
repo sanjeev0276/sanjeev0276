@@ -3,11 +3,11 @@
 #### 🔐 IAM/IGA Engineer | U.S. Citizen | Microsoft Entra ID | Okta | SailPoint | Active Directory | 15+ Years Enterprise IT
 
 ---
-#### 📋 Portfolio Note
+### 📋 Portfolio Note
 This portfolio simulates enterprise IAM/IGA operations — featuring **JML lifecycle automation, RBAC, access governance, access certification, integration, and Zero Trust**. It demonstrates designing and automating identity systems across **Microsoft Entra ID, Okta, SailPoint, Active Directory,** and hybrid environments using **PowerShell, Python, SQL, and Terraform**.
 
 ---
-#### 🏗️ 4 IAM/IGA Projects | 20 Labs Completed | Built in 2026
+### 🏗️ 4 IAM/IGA Projects | 20 Labs Completed | Built in 2026
 **🔹 [SailPoint-IIQ IGA Fundamentals Project](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md) - 4 Labs:**
 Identity Foundation | RBAC & Entitlements | SoD & Policy Violations | Access Certification & Requests. ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
 
