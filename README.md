@@ -29,7 +29,7 @@ IAM/IGA Engineer | Entra ID Engineer | Okta Engineer | SailPoint Engineer | Iden
 
 **🧩 Stack:** Entra ID | Okta | SailPoint | Active Directory | PowerShell | Python | SQL | Terraform | Azure <br><br>
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-Identity-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![Okta](https://img.shields.io/badge/Okta-Workforce_IAM-007DC1?style=flat-square&logo=okta&logoColor=white)
+![Okta](https://img.shields.io/badge/Okta-Workforce_IAM-800020?style=flat-square&logo=okta&logoColor=white&labelColor=007DC1)
 ![SailPoint](https://img.shields.io/badge/SailPoint-IIQ_IGA-003087?style=flat-square&logo=shield&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-Identity-2EA44F?style=flat-square&logo=microsoft&logoColor=white&labelColor=003087)
 
