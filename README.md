@@ -12,7 +12,7 @@ This portfolio simulates enterprise IAM/IGA projects — featuring **JML lifecyc
 Identity Foundation | RBAC & Entitlements | SoD & Policy Violations | Access Certification & Requests. ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
 
 **🔹 [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) - 5 Labs:**
-AD Foundation, RBAC, Offboarding, Lockout, Entra Connect - On-premises Active Directory (VMware Workstation) → Microsoft Entra ID.
+On-Premises AD (VMware) → Entra ID | AD Foundation, RBAC, Offboarding, Lockout & Entra Connect
 
 **🔹 [Okta Series Project](https://github.com/sanjeev0276/Okta-IAM-Series/blob/main/README.md) - 6 Labs:**
 AD Azure VM (Windows Server 2025 DC) → Okta → RBAC → SAML SSO → MFA → JML Automation PowerShell
