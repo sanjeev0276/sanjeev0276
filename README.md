@@ -1,7 +1,7 @@
 ![MODERN IAM STACK](./IAM_Banner_GitHub.png)
+
 ---
 #### 🔐 IAM/IGA Engineer | U.S. Citizen | Microsoft Entra ID | Okta | SailPoint | Active Directory | 15+ Years Enterprise IT
-
 ---
 ### 📋 Portfolio Note
 This portfolio simulates enterprise IAM/IGA operations — featuring **JML lifecycle automation, RBAC, access governance, access certification, integration, and Zero Trust**. It demonstrates designing and automating identity systems across **Microsoft Entra ID, Okta, SailPoint, Active Directory,** and hybrid environments using **PowerShell, Python, SQL, and Terraform**.
