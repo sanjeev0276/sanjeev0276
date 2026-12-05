@@ -1,11 +1,6 @@
 ![MODERN IAM STACK](./IAM_Banner_GitHub_V2.png)
-
 ---
-#### 🔐 IAM/IGA Engineer | Microsoft Entra ID | Okta | SailPoint | Active Directory | 15+ Years Enterprise IT
-
-🛡 **U.S. Citizen** | 📍 **DFW Metroplex, Texas In-Person/Hybrid or Remote USA** | 🔗 [www.linkedin.com/in/sanjeev-shrestha-iam](https://www.linkedin.com/in/sanjeev-shrestha-iam)
-
-<small>🛡️ 500+ LinkedIn connections  | 🛡️ 1,800+ followers </small>
+#### 🔐 IAM/IGA Engineer |U.S. Citizen | Microsoft Entra ID | Okta | SailPoint | Active Directory | 15+ Years Enterprise IT
 
 ---
 #### 📋 Portfolio Note
@@ -30,6 +25,8 @@ IAM/IGA Engineer | Entra ID Engineer | Okta Engineer | SailPoint Engineer | Iden
 
 **🔓 Open to:** Government, Corporate, Private & Healthcare Opportunities
 
+📍 **Location:** DFW Metroplex, Texas In-Person/Hybrid or Remote USA
+
 **🧩 Stack:** Entra ID | Okta | SailPoint | Active Directory | PowerShell | Python | SQL | Terraform | Azure <br><br>
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-Identity-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 ![Okta](https://img.shields.io/badge/Okta-Workforce_IAM-007DC1?style=flat-square&logo=okta&logoColor=white)
@@ -37,3 +34,7 @@ IAM/IGA Engineer | Entra ID Engineer | Okta Engineer | SailPoint Engineer | Iden
 ![Active Directory](https://img.shields.io/badge/Active_Directory-Identity-003366?style=flat-square&logo=microsoft&logoColor=white)
 
 **🔍 Current Focus:** SailPoint IIQ Training from TechFios | Hybrid identity engineering projects (focus on Entra ID, SailPoint, Okta, AD)
+
+<small>🛡️ 500+ LinkedIn connections  | 🛡️ 1,800+ followers </small>
+
+**🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
