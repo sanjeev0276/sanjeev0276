@@ -26,9 +26,9 @@ AD Azure VM (Windows Server 2025 DC) → Okta *.okta.com → RBAC → SAML SSO S
 SAML SSO, RBAC, MFA, JML Lifecycle, Group Rules and Access Governance
 
 **🎯 Target positions:**
-IAM/IGA Engineer | Microsoft Entra ID Engineer | Okta Engineer | SailPoint Engineer | Identity Engineer | IAM Automation Engineer<br>
+IAM/IGA Engineer | Entra ID Engineer | Okta Engineer | SailPoint Engineer | Identity Engineer | IAM Automation Engineer<br>
 
-🔓 Open to Government/Federal/Corporate/Healthcare/Public/Private contract and full-time opportunities
+**🔓 Open to:** Government, Corporate, Private & Healthcare Opportunities
 
 **🧩 Stack:** Microsoft Entra ID | Okta | SailPoint | Active Directory | PowerShell | Python | SQL | Terraform <br><br>
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-Identity-0078D4?style=flat-square&logo=microsoft&logoColor=white)
