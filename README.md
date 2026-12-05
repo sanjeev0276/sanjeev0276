@@ -33,7 +33,7 @@ IAM/IGA Engineer | Entra ID Engineer | Okta Engineer | SailPoint Engineer | Iden
 ![SailPoint](https://img.shields.io/badge/SailPoint-IIQ_IGA-003087?style=flat-square&logo=shield&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-Identity-003366?style=flat-square&logo=microsoft&logoColor=white)
 
-**🔍 Current Focus:** SailPoint IIQ Training from TechFios | Hybrid identity engineering projects (focus on Entra ID, SailPoint, Okta, AD)
+**🔍 Current Focus:** SailPoint IIQ Training (TechFios) | Hybrid identity labs — Entra ID, Okta, SailPoint, AD
 
 <small>🛡️ 500+ LinkedIn connections  | 🛡️ 1,800+ followers </small>
 
