@@ -4,7 +4,7 @@
 #### 🔐 IAM/IGA Engineer | U.S. Citizen | Microsoft Entra ID | Okta | SailPoint | Active Directory | 15+ Years Enterprise IT
 ---
 ### 📋 Portfolio Note
-This portfolio simulates enterprise IAM/IGA projects — featuring **SSO, MFA, FIDO, SAML, OAuth 2.0, OIDC, JML lifecycle automation, RBAC, access governance, access certification, system integration, and Zero Trust**. It demonstrates designing and automating identity systems across **Microsoft Entra ID, Okta, SailPoint, Active Directory,** and hybrid environments using **PowerShell, Python, SQL, and Terraform**.
+This portfolio showcases enterprise IAM/IGA projects and labs covering **SSO, MFA, FIDO2, SAML, OAuth 2.0, OIDC, JML lifecycle automation, RBAC, access governance, access certification, system integration, and Zero Trust**. It demonstrates identity lifecycle management, governance, and automation across **Microsoft Entra ID, Okta, SailPoint, Active Directory**, and hybrid environments using **PowerShell, Python, SQL, and Terraform**.
 
 ---
 ### 🏗️ 4 IAM/IGA Projects | 20 Labs Completed | Built in 2026
