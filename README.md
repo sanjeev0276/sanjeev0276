@@ -25,7 +25,7 @@ IAM/IGA Engineer | Entra ID Engineer | Okta Engineer | SailPoint Engineer | Iden
 
 **🔓 Open to:** Government, Corporate, Private & Healthcare Opportunities
 
-📍 **Location:** DFW Metroplex, Texas In-Person/Hybrid or Remote USA
+📍 **Location:** DFW Metroplex, Texas Onsite/Hybrid or Remote USA
 
 **🧩 Stack:** Entra ID | Okta | SailPoint | Active Directory | PowerShell | Python | SQL | Terraform | Azure <br><br>
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-Identity-0078D4?style=flat-square&logo=microsoft&logoColor=white)
