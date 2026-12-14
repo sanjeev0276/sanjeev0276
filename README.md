@@ -5,7 +5,7 @@
 ---
 <table>
   <tr>
-    <td><b><big>📋 Portfolio Note</big></b></td>
+    <td><b><big>📋 Overview</big></b></td>
     <td align="left"><b><sub>🛡️ 2,000+ LinkedIn Followers & 1,775+ connections</sub></b></td>
   </tr>
 </table>
