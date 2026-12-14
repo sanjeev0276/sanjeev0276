@@ -6,13 +6,14 @@
 <table width="100%">
   <tr>
     <td width="40%" align="left">
-      <b><big>📋 Overview</big></b>
+      <b><big><big>📋 Overview</big></big></b>
     </td>
     <td width="60%" align="left">
       <b><sub>🛡️ 2,000+ LinkedIn Followers & connections</sub></b>
     </td>
   </tr>
 </table>
+
 
 
 This portfolio showcases enterprise IAM/IGA projects and labs covering **SSO, MFA, FIDO2, SAML, OAuth 2.0, OIDC, JML lifecycle automation, RBAC, access governance & certification, system integration, and Zero Trust**. It demonstrates identity lifecycle management, governance, and automation across **Microsoft Entra ID, Okta, SailPoint, Active Directory**, and hybrid environments using **PowerShell, Python, SQL, and Terraform**.
