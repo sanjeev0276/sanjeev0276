@@ -9,7 +9,7 @@
       <b><big><big>📋 Overview</big></big></b>
     </td>
     <td width="65%" align="left">
-      <b><sub>🛡️ 2,000+ LinkedIn Followers & connections</sub></b>
+      <b><sub>🛡️ 2,000+ LinkedIn Followers</sub></b>
     </td>
   </tr>
 </table>
