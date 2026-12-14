@@ -3,16 +3,17 @@
 ---
 #### 🔐 IAM/IGA Engineer | US Citizen | Microsoft Entra ID | Okta | SailPoint | Active Directory | 15+ Years Enterprise IT
 ---
-<table width="100%">
+<table>
   <tr>
-    <td width="60%" align="left">
-      <h4>📋 Overview</h4>
+    <td align="left">
+      <h4>📋&nbsp;Overview&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h4>
     </td>
-    <td width="40%" align="left">
-      <b><sub>🛡️ 2,000+ LinkedIn Followers</sub></b>
+    <td align="right">
+      <b><sub>🛡️&nbsp;2,000+&nbsp;LinkedIn&nbsp;Followers&nbsp;|&nbsp;🛡️&nbsp;1,775+&nbsp;connections</sub></b>
     </td>
   </tr>
 </table>
+
 
 
 
