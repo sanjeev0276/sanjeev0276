@@ -5,20 +5,10 @@
 ---
 <table>
   <tr>
-    <td align="left">
-      <h4>📋&nbsp;Overview&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h4>
-    </td>
-    <td align="right">
-      <b><sub>🛡️&nbsp;2,000+&nbsp;LinkedIn&nbsp;Followers&nbsp;|&nbsp;🛡️&nbsp;1,775+&nbsp;connections</sub></b>
-    </td>
+    <td><b>📋 Overview</b></td>
+    <td><b><sub>🛡️ 2,000+ LinkedIn Followers</sub></b></td>
   </tr>
 </table>
-
-
-
-
-
-
 This portfolio showcases enterprise IAM/IGA projects and labs covering **SSO, MFA, FIDO2, SAML, OAuth 2.0, OIDC, JML lifecycle automation, RBAC, access governance & certification, system integration, and Zero Trust**. It demonstrates identity lifecycle management, governance, and automation across **Microsoft Entra ID, Okta, SailPoint, Active Directory**, and hybrid environments using **PowerShell, Python, SQL, and Terraform**.
 
 ---
