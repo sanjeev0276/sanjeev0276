@@ -5,10 +5,10 @@
 ---
 <table width="100%">
   <tr>
-    <td width="30%" align="left">
+    <td width="35%" align="left">
       <b><big><big>📋 Overview</big></big></b>
     </td>
-    <td width="70%" align="left">
+    <td width="65%" align="left">
       <b><sub>🛡️ 2,000+ LinkedIn Followers & connections</sub></b>
     </td>
   </tr>
