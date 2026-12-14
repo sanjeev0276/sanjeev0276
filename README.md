@@ -2,7 +2,6 @@
 
 ---
 #### 🔐 IAM/IGA Engineer | US Citizen | Microsoft Entra ID | Okta | SailPoint | Active Directory | 15+ Years Enterprise IT
----
 <table>
   <tr>
     <td><b>📋 Overview</b></td>
