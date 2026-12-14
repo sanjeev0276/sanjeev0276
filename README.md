@@ -6,9 +6,10 @@
 <table>
   <tr>
     <td><b><big>📋 Portfolio Note</big></b></td>
-    <td align="right"><sub>🛡️ 2,000+ LinkedIn Followers | 🛡️ 1,775+ connections</sub></td>
+    <td align="right"><sub>🌐 LinkedIn: https://www.linkedin.com/in/sanjeev-shrestha-iam) |🛡️ 2,000+ LinkedIn Followers | 🛡️ 1,775+ connections</sub></td>
   </tr>
 </table>
+
 This portfolio showcases enterprise IAM/IGA projects and labs covering **SSO, MFA, FIDO2, SAML, OAuth 2.0, OIDC, JML lifecycle automation, RBAC, access governance & certification, system integration, and Zero Trust**. It demonstrates identity lifecycle management, governance, and automation across **Microsoft Entra ID, Okta, SailPoint, Active Directory**, and hybrid environments using **PowerShell, Python, SQL, and Terraform**.
 
 ---
