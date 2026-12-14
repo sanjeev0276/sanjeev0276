@@ -6,7 +6,7 @@
 <table>
   <tr>
     <td><b><big>📋 Portfolio Note</big></b></td>
-    <td align="right"><sub>🌐 LinkedIn: https://www.linkedin.com/in/sanjeev-shrestha-iam) |🛡️ 2,000+ LinkedIn Followers | 🛡️ 1,775+ connections</sub></td>
+    <td align="right"><b><sub>🌐 LinkedIn: https://www.linkedin.com/in/sanjeev-shrestha-iam/ | 🛡️ 2,000+ LinkedIn Followers | 🛡️ 1,775+ connections</sub></b></td>
   </tr>
 </table>
 
