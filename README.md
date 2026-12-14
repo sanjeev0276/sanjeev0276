@@ -4,8 +4,8 @@
 #### 🔐 IAM/IGA Engineer | US Citizen | Microsoft Entra ID | Okta | SailPoint | Active Directory | 15+ Years Enterprise IT
 <table>
   <tr>
-    <td><b>📋 Overview</b></td>
-    <td><b><sub>🛡️ 2,000+ LinkedIn Followers</sub></b></td>
+    <td><b>🎯 Overview</b></td>
+    <td><b><sub>📢 2,000+ LinkedIn Followers</sub></b></td>
   </tr>
 </table>
 
