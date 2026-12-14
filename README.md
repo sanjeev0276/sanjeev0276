@@ -1,6 +1,5 @@
 ![MODERN IAM STACK](./IAM_Banner_GitHub_V2.png)
 
----
 #### 🔐 IAM/IGA Engineer | US Citizen | Microsoft Entra ID | Okta | SailPoint | Active Directory | 15+ Years Enterprise IT
 <table>
   <tr>
