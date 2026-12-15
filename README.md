@@ -3,9 +3,16 @@
 #### 🔐 IAM/IGA Engineer | US Citizen | Microsoft Entra ID | Okta | SailPoint | Active Directory | 15+ Years Enterprise IT
 <table>
   <tr>
+    <td>
+      <b>LinkedIn</b>: www.linkedin.com/in/sanjeev-shrestha-iam
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
     <td><b>🎯 Overview</b></td>
     <td><b><sub>💠 2,000+ LinkedIn Followers</sub></b></td>
-  </tr>
+  </tr>  
 </table>
 
 This portfolio showcases enterprise IAM/IGA projects and labs covering **SSO, MFA, FIDO2, SAML, OAuth 2.0, OIDC, JML lifecycle automation, RBAC, access governance & certification, system integration, and Zero Trust**. It demonstrates identity lifecycle management, governance, and automation across **Entra ID, Okta, SailPoint, Active Directory** using **PowerShell, Python, SQL, and Terraform**.
