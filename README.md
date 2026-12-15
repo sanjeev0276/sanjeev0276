@@ -12,7 +12,7 @@
 This portfolio showcases enterprise IAM/IGA projects and labs covering **SSO, MFA, FIDO2, SAML, OAuth 2.0, OIDC, JML lifecycle automation, RBAC, access governance & certification, system integration, and Zero Trust**. It demonstrates identity lifecycle management, governance, and automation across **Entra ID, Okta, SailPoint, Active Directory** using **PowerShell, Python, SQL, and Terraform**.
 
 ### 🏗️ 5 IAM/IGA Projects | 26 Labs Completed | Built in 2026
-**🔹 [End to End Hybrid IAM-From HR to Governance Project]([https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance/blob/main/README.md)) - 6 Labs:**
+**🔹 [End to End Hybrid IAM-From HR to Governance Project](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance/blob/main/README.md) - 6 Labs:**
 HR-AD-EntraID Foundation | Okta-SSO-MFA | SailPoint-IIQ-IGA-Fundamentals | JML-PowerShell| Governance-RBAC | Audit-Enterprise View ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
 
 **🔹 [SailPoint-IIQ IGA Fundamentals Project](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md) - 4 Labs:**
