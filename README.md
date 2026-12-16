@@ -13,7 +13,7 @@ This portfolio showcases Hands-on enterprise identity enterprise engineering IAM
 
 ### 🏗️ 5 IAM/IGA Projects | 26 Labs Completed | Built in 2026
 **🔹 [End to End Hybrid IAM - From HR to Governance](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance/blob/main/README.md) - 6 Labs:**
-HR-AD-EntraID Foundation | Okta-SSO-MFA | SailPoint-IIQ-IGA-Fundamentals | JML-PowerShell| Governance-RBAC | Audit-Enterprise View ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
+HR-AD-EntraID Foundation | Okta-SSO-MFA | SailPoint-IIQ-IGA-Fundamentals | JML-PowerShell | Governance-RBAC | Audit-Enterprise View ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
 
 **🔹 [SailPoint-IIQ IGA Fundamentals Project](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md) - 4 Labs:**
 Identity Foundation | RBAC & Entitlements | SoD & Policy Violations | Access Certification & Requests. 
