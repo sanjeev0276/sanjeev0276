@@ -37,7 +37,7 @@ IAM/IGA Engineer | Entra ID • Okta • SailPoint Engineer | Identity Engineer 
 
 🤖 **AI-Assisted Engineering:** Claude | ChatGPT | Gemini | Microsoft Copilot | Grok
 
-**🧩 Stack:** Entra ID | Okta | SailPoint | Active Directory | PowerShell | Python | SQL | Terraform | Azure <br><br>
+**🧩 Stack:** Entra ID | Okta | SailPoint | Active Directory | PowerShell | Python | SQL | Terraform | Azure
 
 ---
 ![Microsoft Entra ID](https://img.shields.io/badge/Microsoft_Entra_ID-Identity-0078D4?style=flat-square&logo=microsoft&logoColor=white)
