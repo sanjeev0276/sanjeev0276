@@ -27,6 +27,7 @@ Active Directory on Azure VM → Okta → RBAC → SAML SSO → MFA → JML Auto
 **🔹 [Okta Workforce Project](https://github.com/sanjeev0276/Okta-Workforce-IAM/blob/main/README.md) - 5 Labs:**
 SAML SSO, RBAC, MFA, JML Lifecycle, Group Rules and Access Governance
 
+---
 **🎯 Target positions:**
 IAM/IGA Engineer | Entra ID • Okta • SailPoint Engineer | Identity Engineer | IAM Automation Engineer<br>
 
