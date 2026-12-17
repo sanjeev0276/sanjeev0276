@@ -40,6 +40,6 @@ IAM/IGA Engineer | Entra ID • Okta • SailPoint Engineer | Identity Engineer 
 ![SailPoint](https://img.shields.io/badge/SailPoint-IIQ_IGA-003087?style=flat-square&logo=shield&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-Identity-2EA44F?style=flat-square&logo=microsoft&logoColor=white&labelColor=003087)
 
-**🔍 Current Focus:** SailPoint IIQ Training (TechFios) | Hybrid identity labs — Entra ID, Okta, SailPoint, AD
+**🔍 Current Focus:** API-Driven IAM/IGA Automation (Next Project) | Hybrid identity labs — Entra ID, Okta, SailPoint, AD
 
 **🌐 Connect with me on LinkedIn:** 🔗 [www.linkedin.com/in/sanjeev-shrestha-iam](https://www.linkedin.com/in/sanjeev-shrestha-iam)
