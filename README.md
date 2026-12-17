@@ -30,7 +30,7 @@ SAML SSO, RBAC, MFA, JML Lifecycle, Group Rules and Access Governance
 **🎯 Target positions:**
 IAM/IGA Engineer | Entra ID • Okta • SailPoint Engineer | Identity Engineer | IAM Automation Engineer<br>
 
-**🔓 Open to:** Government, Corporate, Private & Healthcare Opportunities
+**🔓 Open to:** Government, Federal, Corporate, Private & Healthcare Opportunities
 
 📍 **Location:** DFW Metroplex, Texas Onsite/Hybrid or Remote USA
 
