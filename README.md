@@ -12,19 +12,19 @@
 This portfolio showcases **Hands-On** enterprise engineering **IAM/IGA projects and labs** covering **SSO, MFA, FIDO2, SAML, OAuth 2.0, OIDC, JML lifecycle automation, RBAC, access governance & certification, system integration, and Zero Trust**. It demonstrates identity lifecycle management, governance, automation across **Entra ID, Okta, SailPoint, Active Directory** using **PowerShell, Python, SQL, and Terraform**.
 
 ### 🏗️ 5 IAM/IGA Projects | 26 Labs Completed | Built in 2026
-**🔹 [End-to-End Hybrid IAM - From HR to Governance](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance/blob/main/README.md) - 6 Labs:**
+**1)🔹 [End-to-End Hybrid IAM - From HR to Governance](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance/blob/main/README.md) - 6 Labs:**
 HR-AD-EntraID Foundation | Okta-SSO-MFA | SailPoint-IIQ-IGA-Fundamentals | JML-PowerShell | Governance-RBAC | Audit-Enterprise View ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
 
-**🔹 [SailPoint-IIQ IGA Fundamentals Project](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md) - 4 Labs:**
+**2)🔹 [SailPoint-IIQ IGA Fundamentals Project](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md) - 4 Labs:**
 Identity Foundation | RBAC & Entitlements | SoD & Policy Violations | Access Certification & Requests.
 
-**🔹 [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) - 5 Labs:**
+**3)🔹 [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) - 5 Labs:**
 On-Premises AD (VMware) → Entra ID | AD Foundation, RBAC, Offboarding, Lockout & Entra Connect
 
-**🔹 [Okta Series Project](https://github.com/sanjeev0276/Okta-IAM-Series/blob/main/README.md) - 6 Labs:**
+**4)🔹 [Okta Series Project](https://github.com/sanjeev0276/Okta-IAM-Series/blob/main/README.md) - 6 Labs:**
 Active Directory on Azure VM → Okta → RBAC → SAML SSO → MFA → JML Automation PowerShell
 
-**🔹 [Okta Workforce Project](https://github.com/sanjeev0276/Okta-Workforce-IAM/blob/main/README.md) - 5 Labs:**
+**5)🔹 [Okta Workforce Project](https://github.com/sanjeev0276/Okta-Workforce-IAM/blob/main/README.md) - 5 Labs:**
 SAML SSO, RBAC, MFA, JML Lifecycle, Group Rules and Access Governance
 
 ---
