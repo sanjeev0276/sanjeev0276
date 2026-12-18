@@ -47,4 +47,4 @@ IAM/IGA Engineer | Entra ID • Okta • SailPoint Engineer | Identity Engineer 
 
 **🔍 Current Focus:** API-Driven IAM/IGA Automation (Next Project) | Hybrid — Entra ID, Okta, SailPoint, AD
 
-**🌐 Connect with me on LinkedIn:** 🔗 [www.linkedin.com/in/sanjeev-shrestha-iam](https://www.linkedin.com/in/sanjeev-shrestha-iam)
+**🌐 Connect with me on LinkedIn:** www.linkedin.com/in/sanjeev-shrestha-iam
