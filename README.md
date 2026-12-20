@@ -15,11 +15,11 @@ This portfolio showcases **Hands-On** enterprise engineering **IAM/IGA projects 
 **🔹1. [End-to-End Hybrid IAM: From HR to Governance](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance/blob/main/README.md) - 6 Labs:**
 HR-AD-EntraID Foundation | Okta-SSO-MFA | SailPoint-IIQ-IGA-Fundamentals | JML-PowerShell | Governance-RBAC | Audit-Enterprise View ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
 
-**🔹2. [SailPoint-IIQ: IGA Fundamentals Project](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md) - 4 Labs:**
-Identity Foundation | RBAC & Entitlements | SoD & Policy Violations | Access Certification & Requests.
-
-**🔹3. [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) - 5 Labs:**
+**🔹2. [AD-Entra ID Integration Project](https://github.com/sanjeev0276/IAM-AD-EntraID-Integration/blob/main/README.md) - 5 Labs:**
 On-Premises AD (VMware) → Entra ID | AD Foundation, RBAC, Offboarding, Lockout & Entra Connect
+
+**🔹3. [SailPoint-IIQ: IGA Fundamentals Project](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md) - 4 Labs:**
+Identity Foundation | RBAC & Entitlements | SoD & Policy Violations | Access Certification & Requests.
 
 **🔹4. [Okta Series Project](https://github.com/sanjeev0276/Okta-IAM-Series/blob/main/README.md) - 6 Labs:**
 Active Directory on Azure VM → Okta → RBAC → SAML SSO → MFA → JML Automation PowerShell
