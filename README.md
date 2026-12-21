@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td><b>🎯 Overview</b></td>
-    <td><b><sub>💠 2,200+ LinkedIn Followers</sub></b></td>
+    <td><b><sub>💠 2,250+ LinkedIn Followers</sub></b></td>
   </tr>  
 </table>
 
