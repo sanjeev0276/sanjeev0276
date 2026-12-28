@@ -38,7 +38,7 @@ IAM/IGA Engineer | Entra ID • Okta • SailPoint Engineer | Identity Engineer 
 
 📍 **Location:** DFW Metroplex, Texas Onsite/Hybrid or Remote USA
 
-🤖 **AI-Assisted Engineering:** Claude | ChatGPT | Copilot | Grok
+🤖 **AI-Assisted Engineering:** Claude | ChatGPT | Copilot 
 
 **🧩 Stack:** Entra ID | Okta | SailPoint | Active Directory | PowerShell | Python | SQL | Terraform | Azure
 
