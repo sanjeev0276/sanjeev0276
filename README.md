@@ -22,7 +22,7 @@ HR-AD-EntraID Foundation | Okta-SSO-MFA | SailPoint-IIQ-IGA-Fundamentals | JML-P
 On-Premises AD (VMware) → Entra ID | AD Foundation, RBAC, Offboarding, Lockout & Entra Connect
 
 **🔹4. [SailPoint-IIQ: IGA Fundamentals Project](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals/blob/main/README.md) - 4 Labs:**
-Identity Foundation | RBAC & Entitlements | SoD & Policy Violations | Access Certification & Requests.
+Identity Foundation | RBAC & Entitlements | SoD & Policy Violations | Access Certification & Requests
 
 **🔹5. [Okta Series Project](https://github.com/sanjeev0276/Okta-IAM-Series/blob/main/README.md) - 6 Labs:**
 Active Directory on Azure VM → Okta → RBAC → SAML SSO → MFA → JML Automation PowerShell
