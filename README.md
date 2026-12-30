@@ -9,7 +9,7 @@
   </tr>  
 </table>
 
-This portfolio showcases **Hands-on IAM/IGA portfolio: SSO, MFA, FIDO2, SAML, OAuth 2.0, OIDC, JML, RBAC, and access governance.**
+This portfolio showcases **Hands-on IAM/IGA projects: SSO, MFA, FIDO2, SAML, OAuth 2.0, OIDC, JML, RBAC, and access governance.**
 Built across **Entra ID, Okta, SailPoint, and AD using PowerShell, Python, SQL, and Terraform.**
 
 ### 🏗️ 6 IAM/IGA Projects | 30 Labs Completed | Built in 2026
