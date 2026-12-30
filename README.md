@@ -9,7 +9,8 @@
   </tr>  
 </table>
 
-This portfolio showcases **Hands-On** enterprise **IAM/IGA projects and labs** covering **SSO, MFA, FIDO2, SAML, OAuth 2.0, OIDC, JML lifecycle automation, RBAC, access governance & certification, system integration, and Zero Trust**. It demonstrates identity lifecycle management, governance, automation across **Entra ID, Okta, SailPoint, Active Directory** using **PowerShell, Python, SQL, and Terraform**.
+This portfolio showcases **Hands-on IAM/IGA portfolio: SSO, MFA, FIDO2, SAML, OAuth 2.0, OIDC, JML, RBAC, and access governance.**
+Built across **Entra ID, Okta, SailPoint, and AD using PowerShell, Python, SQL, and Terraform.**
 
 ### 🏗️ 6 IAM/IGA Projects | 30 Labs Completed | Built in 2026
 **🔹1. [Okta: API-Driven SSO/MFA Automation](https://github.com/sanjeev0276/Okta-API-Driven-SSO-MFA-Automation/blob/main/README.md) - 4 Labs:**
