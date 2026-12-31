@@ -13,7 +13,7 @@ This portfolio showcases **hands-on IAM/IGA projects: SSO, MFA, FIDO2, SAML, OAu
 Built across **Entra ID, Okta, SailPoint, and AD using PowerShell, Python, SQL, and Terraform.**
 
 ### 🏗️ 6 IAM/IGA Projects | 30 Labs Completed | Built in 2026
-**🔹1. [Okta: API-Driven SSO/MFA Automation](https://github.com/sanjeev0276/Okta-API-Driven-SSO-MFA-Automation/blob/main/README.md) - 4 Labs/22 Screenshots:** AD-Okta Sync API Automation | OIDC-SSO App Integration | MFA Authentication Policy Automation | Leaver Audit Logging Automation ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
+**🔹1. [Okta: API-Driven SSO/MFA Automation](https://github.com/sanjeev0276/Okta-API-Driven-SSO-MFA-Automation/blob/main/README.md) - 4 Labs | 22 Screenshots:** AD-Okta Sync API Automation | OIDC-SSO App Integration | MFA Authentication Policy Automation | Leaver Audit Logging Automation ![NEW](https://img.shields.io/badge/-NEW-brightgreen)
 
 **🔹2. [End-to-End Hybrid IAM: From HR to Governance](https://github.com/sanjeev0276/End-to-End-Hybrid-IAM-From-HR-to-Governance/blob/main/README.md) - 6 Labs:**
 HR-AD-EntraID Foundation | Okta-SSO-MFA | SailPoint-IIQ-IGA-Fundamentals | JML-PowerShell | Governance-RBAC | Audit-Enterprise View 
